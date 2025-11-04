@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crafts by Mukesh</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f8f5f2;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #b07d62, #ddb892);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #fefae0;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2.8rem;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 1rem 2rem;
+      border-radius: 10px;
+      animation: fadeIn 2s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    section {
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    section h3 {
+      color: #b07d62;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .product {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .product h4 {
+      margin: 0.8rem;
+      color: #333;
+    }
+
+    .product p {
+      color: #555;
+      padding: 0 1rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    .about {
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.8;
+      color: #444;
+    }
+
+    footer {
+      background: #b07d62;
+      color: white;
+      text-align: center;
+      padding: 1.2rem;
+      margin-top: 3rem;
+    }
+
+    footer a {
+      color: #fefae0;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Crafts by Mukesh</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Handmade with Heart — Discover Beautiful Crafts</h2>
+  </section>
+
+  <section id="products">
+    <h3>Our Products</h3>
+    <div class="products">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1580476262793-ebd8f1e46c59?auto=format&fit=crop&w=600&q=80" alt="Craft 1">
+        <h4>Decorative Pottery</h4>
+        <p>Elegant handmade pottery perfect for your home decor.</p>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1616627457232-8f39ce1c5ca8?auto=format&fit=crop&w=600&q=80" alt="Craft 2">
+        <h4>Woven Baskets</h4>
+        <p>Eco-friendly and beautifully crafted storage baskets.</p>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1601034913837-25c399bfcfcc?auto=format&fit=crop&w=600&q=80" alt="Craft 3">
+        <h4>Wooden Artwork</h4>
+        <p>Unique wooden pieces that blend art and nature.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h3>About Crafts by Mukesh</h3>
+    <div class="about">
+      <p>
+        Crafts by Mukesh is a creative brand dedicated to celebrating the art of handcrafted goods. 
+        Each product tells a story — made with passion, precision, and a touch of tradition. 
+        Our mission is to bring authentic, sustainable, and locally inspired crafts to everyone’s home.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>Contact Us</h3>
+    <p>Email: <a href="mailto:craftsbymukesh@gmail.com">craftsbymukesh@gmail.com</a></p>
+    <p>Follow us on Instagram: <a href="https://instagram.com/" target="_blank">@craftsbymukesh</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Crafts by Mukesh | Designed with ❤️ by Mukesh</p>
+  </footer>
+
+</body>
+</html>
